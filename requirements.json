@@ -1,0 +1,53 @@
+{
+  "project_name": "نظام إدارة نظام صيانة لآلات ومعدات",
+  "project_type": "maintenance_management",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "آلات",
+    "معدات",
+    "مواد_إصلاح"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_آلات",
+    "list_معدات",
+    "list_مواد_إصلاح",
+    "add_آلة",
+    "add_معدة",
+    "add_مادة_إصلاح",
+    "edit_آلة",
+    "edit_معدة",
+    "edit_مادة_إصلاح",
+    "view_آلة",
+    "view_معدة",
+    "view_مادة_إصلاح"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "list_آلات",
+      "list_معدات",
+      "list_مواد_إصلاح",
+      "view_آلة",
+      "view_معدة",
+      "view_مادة_إصلاح"
+    ],
+    "admin": [
+      "list_آلات",
+      "list_معدات",
+      "list_مواد_إصلاح",
+      "add_آلة",
+      "add_معدة",
+      "add_مادة_إصلاح",
+      "edit_آلة",
+      "edit_معدة",
+      "edit_مادة_إصلاح"
+    ]
+  }
+}
